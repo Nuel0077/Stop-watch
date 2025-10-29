@@ -1,0 +1,49 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+}
+.stopwatch {
+    background: #fff;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    width: 300px;
+}
+.time {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #333;
+}
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+button {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+button:hover {
+    opacity: 0.8;
+}
+.start {
+    background: #4caf50;
+}
+.stop {
+    background: #f44336;
+    color: white;
+}
+.reset {
+    background: #2196f3;
+    color: white;
+}
